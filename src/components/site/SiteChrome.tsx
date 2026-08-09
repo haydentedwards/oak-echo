@@ -10,7 +10,7 @@ import { useLocation } from "@tanstack/react-router";
 let hasInitializedOnce = false;
 
 const NAV_LEFT = [
-  { href: "/packages", label: "Products" },
+  { href: "/packages", label: "Packages" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/experience", label: "Experience" },
